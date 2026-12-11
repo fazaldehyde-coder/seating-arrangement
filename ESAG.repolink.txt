@@ -1,0 +1,9 @@
+Project Title: Examination Seating Arrangement Generator (ESAG)
+
+GitHub Repository Link:
+https://github.com/fazaldehyde-coder/seating-arrangement.git
+
+Files Included in Repository:
+- seating_arrangement.py (Main Python Tkinter + SQLite application)
+- README.md (Setup and execution guide)
+- sample_seating.csv (Sample exported seating chart)
